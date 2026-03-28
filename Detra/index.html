@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detra Detail — Premium Mobile Car Detailing in Tema, Ghana</title>
+<meta name="description" content="Professional mobile car detailing at your doorstep in Tema. Call or WhatsApp 0549766501 for instant booking.">
+<meta name="keywords" content="car detailing, car wash, mobile detailing, Tema Ghana, professional car cleaning">
+<meta name="author" content="Detra Detail">
+<meta property="og:title" content="Detra Detail — Premium Mobile Car Detailing in Tema, Ghana">
+<meta property="og:description" content="Professional mobile car detailing at your doorstep in Tema. Call or WhatsApp 0549766501 for instant booking.">
+<meta property="og:type" content="business.business">
+<meta name="theme-color" content="#2563eb">
+<meta name="msapplication-TileColor" content="#2563eb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-QivJlMq6LOqVzfqkordQFF/FbIFe0OCvj8I/8NsIY3tIHgVrXSZSsS7m7rBXIlF2rVQu+2CXe9GfspdysI9bw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='blueGrad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%232563eb;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%235b21b6;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='16' fill='%23f8fafc'/%3E%3Ctext x='10' y='90' font-family='Inter, sans-serif' font-size='48' font-weight='700' fill='%231e293b'%3EDetra%3C/text%3E%3Ctext x='10' y='128' font-family='Inter, sans-serif' font-size='48' font-weight='700' fill='url(%23blueGrad)'%3EDetail%3C/text%3E%3Ccircle cx='120' cy='12' r='6' fill='%232563eb'/%3E%3C/svg%3E">
+
+<!--
+============================================================
+  DETRA DETAIL — FILE STRUCTURE (for download organization)
+============================================================
+
+  detra-detail/
+  ├── index.html            ← This file
+  ├── css/
+  │   └── styles.css        ← Extract <style> block below
+  ├── js/
+  │   └── main.js           ← Extract <script> block below
+  ├── images/
+  │   ├── logo.svg          ← Inline SVG logo (export from markup)
+  │   ├── hero-bg.jpg       ← Replace placeholder
+  │   ├── gallery/
+  │   │   ├── before-1.jpg  ← Before/after placeholders
+  │   │   ├── after-1.jpg
+  │   │   ├── before-2.jpg
+  │   │   ├── after-2.jpg
+  │   │   └── ...
+  │   └── favicon.ico
+  └── README.md
+
+============================================================
+-->
+</head>
+<body>
+
+<!-- ========================================
+     NAVIGATION
+     ======================================== -->
+<nav class="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container navbar-inner">
+    <a href="#" class="nav-logo" aria-label="Detra Detail home">
+      <!-- Logo SVG -->
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="10" fill="#2563eb"/>
+        <path d="M8 26L14 14h2l2 5 2-5h2l6 12h-3l-3.5-7.5L20 26h-2l-2.5-7.5L12 26H8z" fill="white"/>
+        <circle cx="32" cy="12" r="3" fill="#93c5fd"/>
+      </svg>
+      Detra<span style="color:var(--accent)">Detail</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#plans">Plans</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="nav-cta">
+      <a href="https://wa.me/233549766501" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="tel:0549766501" class="btn btn-call btn-sm" style="display:none;">
+        <i class="fa-solid fa-phone"></i> Call
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" id="navToggle">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+  <a href="#services" class="mobile-nav-link"><i class="fa-solid fa-spray-can-sparkles" style="color:var(--accent)"></i> Services</a>
+  <a href="#plans" class="mobile-nav-link"><i class="fa-solid fa-repeat" style="color:var(--accent)"></i> Subscription Plans</a>
+  <a href="#gallery" class="mobile-nav-link"><i class="fa-solid fa-images" style="color:var(--accent)"></i> Gallery</a>
+  <a href="#reviews" class="mobile-nav-link"><i class="fa-solid fa-star" style="color:var(--accent)"></i> Reviews</a>
+  <a href="#faq" class="mobile-nav-link"><i class="fa-solid fa-circle-question" style="color:var(--accent)"></i> FAQ</a>
+  <a href="#location" class="mobile-nav-link"><i class="fa-solid fa-location-dot" style="color:var(--accent)"></i> Location</a>
+  <div class="mobile-actions">
+    <a href="tel:0549766501" class="btn btn-call btn-full"><i class="fa-solid fa-phone"></i> Call 0549766501</a>
+    <a href="https://wa.me/233549766501" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+  </div>
+</div>
+
+<!-- ========================================
+     HERO SECTION
+     ======================================== -->
+<header class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <!-- Glow orbs -->
+  <div class="hero-glow" style="width:300px;height:300px;background:rgba(37,99,235,0.15);top:10%;left:-5%;" aria-hidden="true"></div>
+  <div class="hero-glow" style="width:200px;height:200px;background:rgba(96,165,250,0.1);bottom:15%;right:-3%;animation-delay:3s;" aria-hidden="true"></div>
+
+  <!-- Speed lines -->
+  <div class="hero-speed-line" style="top:15%;width:280px;--dur:2.4s;--del:0s;" aria-hidden="true"></div>
+  <div class="hero-speed-line" style="top:32%;width:180px;--dur:1.8s;--del:0.7s;" aria-hidden="true"></div>
+  <div class="hero-speed-line" style="top:50%;width:320px;--dur:2.6s;--del:1.3s;" aria-hidden="true"></div>
+  <div class="hero-speed-line" style="top:68%;width:200px;--dur:1.5s;--del:0.4s;" aria-hidden="true"></div>
+  <div class="hero-speed-line" style="top:82%;width:240px;--dur:2.1s;--del:1.8s;" aria-hidden="true"></div>
+  <div class="hero-speed-line" style="top:24%;width:150px;--dur:1.6s;--del:2.2s;" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <!-- Logo -->
+    <div class="hero-logo">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="10" fill="#2563eb"/>
+        <path d="M8 26L14 14h2l2 5 2-5h2l6 12h-3l-3.5-7.5L20 26h-2l-2.5-7.5L12 26H8z" fill="white"/>
+        <circle cx="32" cy="12" r="3" fill="#93c5fd"/>
+      </svg>
+      <div class="hero-logo-text">Detra<span>Detail</span></div>
+    </div>
+
+    <h1>Premium Car Detailing<br>in <span class="highlight">Tema</span></h1>
+    <p class="hero-sub">Shine That Speaks — Professional mobile car wash at your doorstep</p>
+
+    <div class="hero-buttons">
+      <a href="tel:0549766501" class="btn btn-call">
+        <i class="fa-solid fa-phone"></i> Call Now
+      </a>
+      <a href="https://wa.me/233549766501" class="btn btn-whatsapp" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+
+    <p class="hero-phone"><i class="fa-solid fa-phone" style="margin-right:4px;"></i> 0549766501</p>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-hint-line"></div>
+  </div>
+</header>
+
+<!-- ========================================
+     SERVICES SECTION
+     ======================================== -->
+<section class="section" id="services" style="position:relative;overflow:hidden;">
+  <!-- Subtle speed streaks -->
+  <div class="section-streak" style="top:20%;width:150px;--dur:4s;--del:0s;" aria-hidden="true"></div>
+  <div class="section-streak" style="top:60%;width:200px;--dur:5s;--del:2s;" aria-hidden="true"></div>
+  <div class="section-streak" style="top:80%;width:120px;--dur:3.5s;--del:4s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label" style="justify-content:center;">Our Services</div>
+      <h2 class="section-title">What We Offer</h2>
+      <p class="section-desc mx-auto">Choose the service that fits your needs. We come to you fully equipped — no water or power needed.</p>
+    </div>
+
+    <div class="services-grid reveal-stagger">
+      <!-- 1. Basic Exterior Wash -->
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+        <div class="service-name">Basic Exterior Wash</div>
+        <div class="service-price">GH₵65</div>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Hand wash using car shampoo</li>
+          <li><i class="fa-solid fa-check"></i> Cleaning of wheels and tires</li>
+          <li><i class="fa-solid fa-check"></i> Rinse and microfiber drying</li>
+          <li><i class="fa-solid fa-check"></i> Cleaning exterior windows</li>
+          <li><i class="fa-solid fa-check"></i> Tire shine applied</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Basic%20Exterior%20Wash%20(GH%E2%82%B565)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+
+      <!-- 2. Standard Wash -->
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-car-side"></i></div>
+        <div class="service-name">Standard Wash</div>
+        <div class="service-price">GH₵110</div>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Exterior hand wash and rinse</li>
+          <li><i class="fa-solid fa-check"></i> Wheel and tire cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Interior vacuum (seats, carpets, trunk)</li>
+          <li><i class="fa-solid fa-check"></i> Dashboard and center console wipe</li>
+          <li><i class="fa-solid fa-check"></i> Interior & exterior window cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Tire shine</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Standard%20Wash%20(GH%E2%82%B5110)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+
+      <!-- 3. Interior Deep Cleaning -->
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+        <div class="service-name">Interior Deep Cleaning</div>
+        <div class="service-price">GH₵200</div>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Deep vacuum</li>
+          <li><i class="fa-solid fa-check"></i> Seat and carpet shampoo</li>
+          <li><i class="fa-solid fa-check"></i> Stain removal</li>
+          <li><i class="fa-solid fa-check"></i> Dashboard & panels cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Interior windows</li>
+          <li><i class="fa-solid fa-check"></i> Deodorizing</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Interior%20Deep%20Cleaning%20(GH%E2%82%B5200)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+
+      <!-- 4. Exterior Detailing -->
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+        <div class="service-name">Exterior Detailing</div>
+        <div class="service-price">GH₵180</div>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Foam pre-wash</li>
+          <li><i class="fa-solid fa-check"></i> Detailing shampoo wash</li>
+          <li><i class="fa-solid fa-check"></i> Clay bar treatment</li>
+          <li><i class="fa-solid fa-check"></i> Wax protection</li>
+          <li><i class="fa-solid fa-check"></i> Deep wheel cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Tire dressing</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Exterior%20Detailing%20(GH%E2%82%B5180)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+
+      <!-- 5. Full Car Detailing — FEATURED -->
+      <div class="service-card featured reveal">
+        <div class="featured-badge">Most Popular</div>
+        <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="service-name">Full Car Detailing</div>
+        <div class="service-price">GH₵360</div>
+        <ul class="service-features">
+          <li><i class="fa-solid fa-check"></i> Full interior + exterior cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Wax protection applied</li>
+          <li><i class="fa-solid fa-check"></i> Shampoo cleaning of seats & carpets</li>
+          <li><i class="fa-solid fa-check"></i> Dashboard polish</li>
+          <li><i class="fa-solid fa-check"></i> Complete window cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Tire shine and dressing</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Full%20Car%20Detailing%20(GH%E2%82%B5360)" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     SUBSCRIPTION PLANS
+     ======================================== -->
+<section class="section section-alt" id="plans" style="position:relative;overflow:hidden;">
+  <div class="section-streak" style="top:30%;width:180px;--dur:4.5s;--del:1s;" aria-hidden="true"></div>
+  <div class="section-streak" style="top:70%;width:140px;--dur:3.8s;--del:3s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label" style="justify-content:center;">Save More</div>
+      <h2 class="section-title">Monthly Plans</h2>
+      <p class="section-desc mx-auto">Keep your car spotless every month at a fraction of the cost.</p>
+    </div>
+
+    <div class="plans-grid reveal-stagger">
+      <!-- BASIC -->
+      <div class="plan-card reveal">
+        <div class="plan-name">Basic</div>
+        <div class="plan-price">GH₵200<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-check"></i> 4 exterior washes</li>
+          <li><i class="fa-solid fa-check"></i> Wheels & windows</li>
+          <li><i class="fa-solid fa-check"></i> Tire shine</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Basic%20Monthly%20Plan%20(GH%E2%82%B5200%2Fmo)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Subscribe via WhatsApp</a>
+      </div>
+
+      <!-- PRO — Popular -->
+      <div class="plan-card popular reveal">
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">GH₵400<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-check"></i> Exterior wash</li>
+          <li><i class="fa-solid fa-check"></i> Interior vacuum</li>
+          <li><i class="fa-solid fa-check"></i> Dashboard wipe</li>
+          <li><i class="fa-solid fa-check"></i> Windows</li>
+          <li><i class="fa-solid fa-check"></i> Tire shine</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Pro%20Monthly%20Plan%20(GH%E2%82%B5400%2Fmo)" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Subscribe via WhatsApp</a>
+      </div>
+
+      <!-- ELITE -->
+      <div class="plan-card reveal">
+        <div class="plan-name">Elite</div>
+        <div class="plan-price">GH₵700<span>/mo</span></div>
+        <ul class="plan-features">
+          <li><i class="fa-solid fa-check"></i> Weekly cleaning</li>
+          <li><i class="fa-solid fa-check"></i> + 2 deep detail sessions</li>
+          <li><i class="fa-solid fa-check"></i> Shampoo cleaning</li>
+          <li><i class="fa-solid fa-check"></i> Wax protection</li>
+        </ul>
+        <a href="https://wa.me/233549766501?text=Hi%2C%20I%20want%20the%20Elite%20Monthly%20Plan%20(GH%E2%82%B5700%2Fmo)" class="btn btn-outline btn-sm btn-full" target="_blank" rel="noopener">Subscribe via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     GALLERY SECTION
+     ======================================== -->
+<section class="section" id="gallery" style="position:relative;overflow:hidden;">
+  <div class="section-streak" style="top:25%;width:160px;--dur:5s;--del:0.5s;" aria-hidden="true"></div>
+  <div class="section-streak" style="top:55%;width:200px;--dur:4s;--del:2.5s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label" style="justify-content:center;">Our Work</div>
+      <h2 class="section-title">Before & After</h2>
+      <p class="section-desc mx-auto">See the Detra Detail difference. Real results from real customers.</p>
+    </div>
+
+    <div class="gallery-grid reveal-stagger">
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Before & After</span>
+        <img src="./images/Before_After image.png" alt="Before and after car detailing result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-spray-can-sparkles"></i> Full Transformation</span>
+          <p>Complete Interior & Exterior Detail</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Interior Cleaning</span>
+        <img src="./images/Interiror cleaning.jpg" alt="Interior deep cleaning result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-couch"></i> Interior Deep Clean</span>
+          <p>Shampoo & Stain Removal</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Clay Bar Treatment</span>
+        <img src="./images/clay_bar.jpg" alt="Clay bar detailing result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-gem"></i> Exterior Detailing</span>
+          <p>Clay Bar & Paint Protection</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Car Foaming</span>
+        <img src="./images/Car foaming.jpg" alt="Car foaming wash result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-droplet"></i> Pre-Wash</span>
+          <p>Foam Wash & Rinse</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Car Detailing</span>
+        <img src="./images/Car detailing.jpg" alt="Professional car detailing result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-shield-halved"></i> Premium Detail</span>
+          <p>Full Car Detail Package</p>
+        </div>
+      </div>
+      <div class="gallery-item reveal">
+        <span class="gallery-placeholder-badge">Wax Protection</span>
+        <img src="./images/Wax application.png" alt="Wax protection application result" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="tag"><i class="fa-solid fa-droplet"></i> Wax Protection</span>
+          <p>Long-Lasting Shine & Defense</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     TESTIMONIALS
+     ======================================== -->
+<section class="section section-alt" id="reviews" style="position:relative;overflow:hidden;">
+  <div class="section-streak" style="top:40%;width:170px;--dur:4.2s;--del:1.5s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label" style="justify-content:center;">Testimonials</div>
+      <h2 class="section-title">What Customers Say</h2>
+    </div>
+
+    <div class="testimonials-grid reveal-stagger">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonial-text">"My car looks brand new! The attention to detail is incredible. They came to my house and finished in under 2 hours."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">KA</div>
+          <div>
+            <div class="testimonial-name">Kwame Asante</div>
+            <div class="testimonial-car">Toyota Camry 2021</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Very professional service. The interior deep clean removed stains I thought were permanent. Highly recommend!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AM</div>
+          <div>
+            <div class="testimonial-name">Abena Mensah</div>
+            <div class="testimonial-car">Honda CR-V 2022</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonial-text">"Super convenient, they came to me. I didn't have to lift a finger. The wax job still beads water after 3 weeks!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">EO</div>
+          <div>
+            <div class="testimonial-name">Emmanuel Okyere</div>
+            <div class="testimonial-car">Hyundai Tucson 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     LOCATION SECTION
+     ======================================== -->
+<section class="section" id="location">
+  <div class="container">
+    <div class="location-box reveal">
+      <div class="location-icon">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <h2>Serving Tema Only</h2>
+      <p>We provide mobile detailing services anywhere in Tema. Fully equipped — we bring our own water, power, and supplies.</p>
+      <a href="https://wa.me/233549766501?text=Hi%2C%20I%27m%20in%20Tema%20and%20want%20to%20book%20a%20detailing%20service." class="btn btn-whatsapp" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Book in Tema
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     FAQ SECTION
+     ======================================== -->
+<section class="section section-alt" id="faq" style="position:relative;overflow:hidden;">
+  <div class="section-streak" style="top:35%;width:130px;--dur:4.8s;--del:0.8s;" aria-hidden="true"></div>
+  <div class="section-streak" style="top:75%;width:190px;--dur:3.6s;--del:3.5s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:48px;">
+      <div class="section-label" style="justify-content:center;">FAQ</div>
+      <h2 class="section-title">Common Questions</h2>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do I choose a time for the service?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">No — after you book via call or WhatsApp, we will contact you to arrange a convenient time. We work around your schedule.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Do I need to provide water or electricity?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">No, we come fully equipped with our own water tank, power supply, and all cleaning products. You don't need to provide anything.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How long does a service take?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">It depends on the service. A basic exterior wash takes about 30–45 minutes. A full car detailing takes 1–3 hours. We'll give you an estimate when you book.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What areas in Tema do you cover?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">We serve all areas within Tema — Community 1 through 25, Tema Industrial Area, Ashiaman, and surrounding areas. Contact us to confirm your location.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I cancel or reschedule?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Yes, just let us know via WhatsApp or call at least 2 hours before your scheduled time. No cancellation fees.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     FINAL CTA SECTION
+     ======================================== -->
+<section class="final-cta">
+  <!-- Speed streaks -->
+  <div class="cta-speed-line" style="top:20%;width:250px;--dur:3s;--del:0s;" aria-hidden="true"></div>
+  <div class="cta-speed-line" style="top:45%;width:300px;--dur:3.5s;--del:1s;" aria-hidden="true"></div>
+  <div class="cta-speed-line" style="top:70%;width:200px;--dur:2.5s;--del:2s;" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="reveal">
+      <h2>Ready to Make Your Car Shine?</h2>
+      <p>Book now and we'll be at your door. It's that simple.</p>
+      <div class="final-cta-buttons">
+        <a href="tel:0549766501" class="btn btn-call">
+          <i class="fa-solid fa-phone"></i> Call 0549766501
+        </a>
+        <a href="https://wa.me/233549766501" class="btn btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     FOOTER
+     ======================================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-logo">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="10" fill="#2563eb"/>
+        <path d="M8 26L14 14h2l2 5 2-5h2l6 12h-3l-3.5-7.5L20 26h-2l-2.5-7.5L12 26H8z" fill="white"/>
+        <circle cx="32" cy="12" r="3" fill="#93c5fd"/>
+      </svg>
+      <span>DetraDetail</span>
+    </div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#plans">Plans</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <p class="footer-copy">2024 Detra Detail. Mobile Car Detailing in Tema, Ghana. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ========================================
+     STICKY BOTTOM BAR (MOBILE ONLY)
+     ======================================== -->
+<div class="sticky-bar" id="stickyBar" role="complementary" aria-label="Quick actions">
+  <a href="tel:0549766501" class="btn btn-call">
+    <i class="fa-solid fa-phone"></i> Call Now
+  </a>
+  <a href="https://wa.me/233549766501" class="btn btn-whatsapp" target="_blank" rel="noopener">
+    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+  </a>
+</div>
+
+
+<script src="./js/main.js"></script>
+</body>
+</html>
